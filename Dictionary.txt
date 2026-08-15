@@ -1,0 +1,102 @@
+1️⃣ Create a dictionary without using {} brackets
+Expected Output: { 'name':'kumar', 'pin':'101' }
+
+
+s=dict()
+s['name']='kumar'
+s['pin']='101'
+print(s)
+________________________________________
+2️⃣ Remove the last inserted key-value pair from a dictionary
+(Hint: Use .popitem() method)
+
+d={'Name':'Saritha','ID':126,'Branch':'CSE','Phone':987654321}
+s=d.popitem()
+print(s)
+_______________________________________
+3️⃣ Check if a given key exists in a dictionary
+Input: d = {'a': 1, 'b': 2}, key = 'b'
+Expected Output: True
+
+
+d={'a':1,'b':2}
+key='b'
+if key in d:
+    print("True")
+else:
+    print("False")
+________________________________________
+4️⃣ Merge two dictionaries
+Input:
+d1 = {'a': 1, 'b': 2}
+d2 = {'c': 3, 'd': 4}
+Output: {'a': 1, 'b': 2, 'c': 3, 'd': 4}
+
+d1={'a':1,'b':2}
+d2={'c':3,'d':4}
+for x,y in d2.items():
+    d1[x]=y
+print(d1)
+________________________________________
+5️⃣ Find the length of a dictionary
+Input: d = {'a': 1, 'b': 2, 'c': 3}
+Output: 3
+
+d={'a':1,'b':2,'c':3}
+print(len(d))
+________________________________________
+
+6️⃣ Count the frequency of each character in a string and store in a dictionary
+Input: "programming"
+Output: {'p':1, 'r':2, 'o':1, 'g':2, 'a':1, 'm':2, 'i':1, 'n':1}
+
+l='Programming'
+d={}
+for i in l:
+    if i not in d:
+        d[i]=1
+    else:
+        d[i]=d[i]+1
+print(d)
+________________________________________
+7️⃣ Reverse keys and values of a dictionary
+Input: {'a': 1, 'b': 2, 'c': 3}
+Output: {1: 'a', 2: 'b', 3: 'c'}
+
+d={'a':1,'b':2,'c':3}
+s={}
+for k,v in d.items():
+    s[v]=k
+print(s) 
+________________________________________
+
+9️⃣ Create a dictionary from two lists
+Input:
+keys = ['name', 'age', 'city']
+values = ['John', 25, 'New York']
+Output: {'name': 'John', 'age': 25, 'city': 'New York'}
+
+keys=['name','age','city']
+values=['Jhons',25,'New York']
+d={}
+for x in range(len(keys)):
+    d[keys[x]]=values[x]
+print(d)
+
+__________________________________________________
+
+10.   print prime numbers between 10 to 20 using list comprehension 
+
+l_c = [x  for x in range(10,21) if all(x%y!=0  for y in range(2,x)) ]
+print(l_c)
+
+
+
+
+
+
+
+
+
+
+
